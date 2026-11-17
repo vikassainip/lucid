@@ -1,7 +1,7 @@
 package com.lucid.core.auth;
 
-import com.lucid.core.user.UserEntity;
-import com.lucid.core.user.UserRepository;
+import com.lucid.core.entity.UserEntity;
+import com.lucid.core.repository.UserRepository;
 import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;

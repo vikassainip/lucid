@@ -1,4 +1,4 @@
-package com.lucid.core.user;
+package com.lucid.core.entity;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;

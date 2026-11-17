@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="../css/layout.css">
+    <link rel="stylesheet" href="../css/chats.css">
+    <title>Lucid | Chats</title>
+    <script src="../scripts/auth.js" defer></script>
+    <script src="../scripts/layout.js" defer></script>
+    <script src="../scripts/chats.js" defer></script>
+</head>
+<body data-page="chats">
+<main class="app-main" id="chatpage">
+    <div id = "chat-container">
+        <div id = "chat-history">
+            <div id = "chat-messages">
+                <!-- This will be controlled by js script according to message send and received -->
+            </div>
+        </div>
+
+        <div id = "chat-input">
+            <input type="text" id="message" placeholder="Type your message..." aria-label="Chat message">
+            <button id="send" aria-label="Send" title="Send">➤</button>
+        </div>
+    </div>
+</main>
+</body>
+</html>

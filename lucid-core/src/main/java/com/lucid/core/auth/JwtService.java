@@ -39,6 +39,14 @@ public class JwtService {
         return null;
     }
 
+    public String resolveTokenFromWebSocketRequest(HttpServletRequest request) {
+        String tokenParam = request.getParameter("token");
+        if (tokenParam != null && !tokenParam.isBlank()) {
+            return tokenParam.trim();
+        }
+        return null;
+    }
+
     public Claims decodeToken(String token) {
         return Jwts.parser()
                 .verifyWith(getSigningKey())

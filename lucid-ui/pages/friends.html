@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lucid | Friends</title>
+    <link rel="stylesheet" href="../css/layout.css" />
+    <link rel="stylesheet" href="../css/home.css" />
+    <link rel="stylesheet" href="../css/friends.css" />
+    <script src="../scripts/auth.js" defer></script>
+    <script src="../scripts/layout.js" defer></script>
+    <script src="../scripts/friends.js" defer></script>
+  </head>
+  <body data-page="friends">
+    <main class="app-main friends-page">
+      <section class="friend-search" aria-labelledby="friend-search-heading">
+        <h1 id="friend-search-heading">Find Friends</h1>
+        <form id="friend-search-form">
+          <label class="sr-only" for="friend-search-input">Friend username</label>
+          <input id="friend-search-input" name="friendName" type="search" placeholder="Search by username" autocomplete="off" required />
+          <button type="submit">Search &amp; Add</button>
+        </form>
+        <p id="friend-search-message" role="status"></p>
+      </section>
+
+      <section class="friends-section" aria-labelledby="friends-heading">
+        <h2 id="friends-heading">My Friends</h2>
+        <div id="friends-list" class="friends-list">
+          <p class="friends-status">Loading friends...</p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

@@ -6,7 +6,7 @@ import org.springframework.web.bind.annotation.RestController;
 
 @RestController
 @RequestMapping("/api")
-public class IncomingController {
+public class TestController {
 
     @GetMapping("/health")
     public String health() {

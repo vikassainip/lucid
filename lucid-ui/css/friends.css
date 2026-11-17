@@ -1,0 +1,128 @@
+* {
+  box-sizing: border-box;
+}
+
+.friends-page {
+  min-height: calc(100vh - 64px);
+  padding: calc(var(--header-height) + 32px) 32px 32px;
+}
+
+.friend-search,
+.friends-section {
+  max-width: 900px;
+  margin: 0 auto 24px;
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+
+.friend-search h1,
+.friends-section h2 {
+  margin-top: 0;
+}
+
+#friend-search-form {
+  display: flex;
+  gap: 10px;
+}
+
+#friend-search-input {
+  flex: 1;
+  min-width: 0;
+  padding: 11px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+#friend-search-form button,
+.remove-friend-btn,
+.accept-friend-btn {
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 14px;
+  background: #0a84ff;
+  color: #ffffff;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+#friend-search-form button:hover {
+  background: #086fcf;
+}
+
+.accept-friend-btn {
+  background: #16a34a;
+}
+
+.accept-friend-btn:hover {
+  background: #15803d;
+}
+
+.pending-friend {
+  border-color: #bfdbfe;
+  background: #eff6ff;
+}
+
+.remove-friend-btn {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.remove-friend-btn:hover {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+#friend-search-message {
+  min-height: 20px;
+  margin: 10px 0 0;
+  color: #374151;
+}
+
+.friends-list {
+  display: grid;
+  gap: 10px;
+}
+
+.friend-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+}
+
+.friend-name {
+  font-weight: 700;
+}
+
+.friends-status {
+  margin: 0;
+  color: #6b7280;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (max-width: 640px) {
+  .friends-page {
+    padding: calc(var(--header-height) + 16px) 16px 16px;
+  }
+
+  #friend-search-form {
+    flex-direction: column;
+  }
+}
